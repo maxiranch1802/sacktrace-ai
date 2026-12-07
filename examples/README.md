@@ -1,0 +1,2 @@
+# Synthetic examples / Ejemplos sintéticos
+assignment.json is an illustrative draft contract, not an Odoo export, schema or implemented API. IDs, weights and quantities are fictitious. Validate units and revisions against staging ERP before adopting. / Contrato preliminar ilustrativo, no exportación de Odoo, esquema ni API implementada. IDs, pesos y cantidades ficticios. Validar unidades y revisiones en pruebas antes de adoptar.

@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.1-draft",
+  "event_id": "synthetic-event-001",
+  "event_type": "dispatch.assigned",
+  "shipment_id": "DEMO-001",
+  "revision": 1,
+  "dock_id": "DEMO-DOCK-01",
+  "session_id": "DEMO-SESSION-001",
+  "source_id": "DEMO-ERP",
+  "occurred_at": "2026-01-01T12:00:00Z",
+  "sequence": 1,
+  "lines": [
+    {
+      "line_id": "1",
+      "sku": "DEMO-BAG-20",
+      "quantity": 12,
+      "unit": "bag",
+      "package_weight_kg": 20
+    },
+    {
+      "line_id": "2",
+      "sku": "DEMO-BAG-25",
+      "quantity": 8,
+      "unit": "bag",
+      "package_weight_kg": 25
+    }
+  ]
+}
